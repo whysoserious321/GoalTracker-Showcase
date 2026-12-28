@@ -1,10 +1,10 @@
-[![GoalTracker on Raspberry Pi 5. Try a week of check-ins.](assets/cover.png)](docs/index.html)
+[![GoalTracker on Raspberry Pi 5. Try a week of check-ins.](assets/cover.png)](https://whysoserious321.github.io/GoalTracker-Showcase/)
 
 # GoalTracker
 
 I built GoalTracker to see which routines I keep up over time. I can check off a daily goal, record a weekly one and see where a streak began. A Python application on my Raspberry Pi 5 keeps the history in a single JSON file. That makes every save a rewrite of the entire record.
 
-**[Try GoalTracker ↗](docs/index.html)** &nbsp; · &nbsp; [Interrupted saves](#when-a-save-is-interrupted) &nbsp; · &nbsp; [Architecture](#from-check-in-to-gallery)
+**[Try GoalTracker ↗](https://whysoserious321.github.io/GoalTracker-Showcase/)** &nbsp; · &nbsp; [Interrupted saves](#when-a-save-is-interrupted) &nbsp; · &nbsp; [Architecture](#from-check-in-to-gallery)
 
 | Check in | Explore the calendar | Compare streaks |
 |:---:|:---:|:---:|
