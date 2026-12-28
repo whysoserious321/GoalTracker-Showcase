@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-IE">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; connect-src 'none'; base-uri 'none'"
+  />
+  <title>GoalTracker · Interactive demo</title>
+  <link rel="stylesheet" href="style.css" />
+  <header>
+    <strong><i>✓</i> GoalTracker</strong
+    ><button id="reset">↺ &nbsp;Reset demo</button>
+  </header>
+  <main>
+    <section id="hero">
+      <small id="stamp"></small>
+      <h1></h1>
+      <p id="summary"></p>
+    </section>
+    <nav aria-label="Select a goal"></nav>
+    <div class="layout">
+      <article id="track">
+        <small id="period"></small>
+        <h2>Check-ins</h2>
+        <p>Tap to cycle through done, skipped and missed.</p>
+        <div id="rows"></div>
+        <footer role="status"></footer>
+      </article>
+      <div>
+        <article id="history">
+          <small>Streak gallery</small>
+          <h2 id="range"></h2>
+          <div id="grid"></div>
+          <p id="detail" aria-live="polite"></p>
+          <div id="key"></div>
+        </article>
+        <article id="best">
+          <small>Personal records</small>
+          <h2>Longest streaks</h2>
+          <div id="runs"></div>
+        </article>
+      </div>
+    </div>
+    <aside>
+      Interactive demo &nbsp;·&nbsp; Fictional records ending 28 June 2026
+      &nbsp;·&nbsp; <span></span>
+    </aside>
+  </main>
+  <script src="app.js"></script>
+</html>
